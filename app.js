@@ -25,7 +25,7 @@ const options = {
     },
     servers: [
       {
-        url: "http://localhost:3000"
+        url: "https://a28-api-rest-mvc-swagger.onrender.com"
       }
     ]
   },
